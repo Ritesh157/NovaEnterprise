@@ -62,3 +62,9 @@ qdrant_storage/
 
 # Uploaded documents (runtime data, not source)
 uploads/
+
+# Claude Code
+/.claude/settings.local.json
+/.claude/agent-calls.jsonl
+/CLAUDE.local.md
+/.claude.bak-*/
